@@ -34,20 +34,6 @@ Esta edição foi preparada para a leitura das doze frases da disciplina. A segm
 
 O navegador pode guardar localmente a identificação e as medidas registradas. Em computador compartilhado, baixe seus resultados e limpe os dados do site ao terminar. Não publique gravações, planilhas ou atividades identificadas no repositório.
 
-## Como publicar no GitHub Pages
-
-1. Crie um repositório público, por exemplo `atlas-vocalico-uepb`. Deixe desmarcada a criação automática do README.
-2. Extraia o ZIP. Na página inicial do repositório vazio, clique em **uploading an existing file**. Se o repositório já contiver arquivos, use **Add file → Upload files**.
-3. Arraste `index.html` e `README.md` diretamente para a raiz. Clique em **Commit changes** e confirme na branch `main`.
-4. Em **Settings → Pages → Build and deployment**, escolha **Deploy from a branch** em **Source**.
-5. Selecione **main** e **/(root)**. Clique em **Save**.
-6. Aguarde a publicação e abra **Settings → Pages → Visit site**. O endereço habitual é `https://SEU-USUARIO.github.io/atlas-vocalico-uepb/`. Copie o endereço efetivamente exibido pelo GitHub.
-7. Antes de distribuir o link, teste em uma janela privada. Confira o Guia rápido, o download do TXT e a geração do PDF.
-
-Para atualizar, substitua o `index.html` na mesma branch e confirme o commit. Se a página não abrir, confira se o arquivo está na raiz e consulte **Actions** para verificar a publicação.
-
-[Criação do site](https://docs.github.com/pt/pages/getting-started-with-github-pages/creating-a-github-pages-site) · [Configuração da publicação](https://docs.github.com/pt/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-
 ## Como citar
 
 **APA 7**  
