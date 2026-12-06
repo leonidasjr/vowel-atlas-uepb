@@ -1,4 +1,4 @@
-# Atlas Vocálico | Vowel Atlas
+# Vowel Atlas | Atlas Vocálico 
 
 **Fonética da Língua Inglesa II · UEPB · 2026.2**  
 Prof. Dr. Leônidas Silva Jr. · v0.01_UEPB
