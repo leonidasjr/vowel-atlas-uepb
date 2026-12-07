@@ -34,12 +34,16 @@ Esta edição foi preparada para a leitura das doze frases da disciplina. A segm
 
 O navegador pode guardar localmente a identificação e as medidas registradas. Em computador compartilhado, baixe seus resultados e limpe os dados do site ao terminar. Não publique gravações, planilhas ou atividades identificadas no repositório.
 
-===============================
-# *** Atualizações | Updates***
-===============================
+========================
+# Atualizações | Updates
+========================
 
-## Vowel Atlas • v0.02_UEPB
-Revisão acústica de dezembro de 2026. Fonética da Língua Inglesa II • UEPB • Leônidas Silva Jr.
+# Atlas Vocálico | Vowel Atlasv - 0.02_UEPB
+
+**Fonética da Língua Inglesa II · UEPB · 2026.2**  
+Prof. Dr. Leônidas Silva Jr. · v0.02_UEPB
+
+Revisão de processamento acústico (07 de dezembro de 2026).
 
 ## Atividade
 Abra o Atlas, escolha EN ou PT e preencha aluno(a) e matrícula. No modo de inglês americano, selecione um WAV ou MP3 com as doze leituras “I see WORD badly.” na sequência dos slides. Confirme o download da planilha. Transfira as medidas para o formulário, uma por vez. Baixe o gráfico ou use Gerar atividade. A folha A4 individual conserva o modelo original da v0.02_UEPB. Mantenha internet disponível para carregar as bibliotecas.
