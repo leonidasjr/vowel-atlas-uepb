@@ -1,49 +1,19 @@
-# Atlas Vocálico | Vowel Atlas
+# Vowel Atlas • v0.02_UEPB
+Revisão acústica de dezembro de 2026. Fonética da Língua Inglesa II • UEPB • Leônidas Silva Jr.
 
-**Fonética da Língua Inglesa II · UEPB · 2026.2**  
-Prof. Dr. Leônidas Silva Jr. · v0.01_UEPB
+## Atividade
+Abra o Atlas, escolha EN ou PT e preencha aluno(a) e matrícula. No modo de inglês americano, selecione um WAV ou MP3 com as doze leituras “I see WORD badly.” na sequência dos slides. Confirme o download da planilha. Transfira as medidas para o formulário, uma por vez. Baixe o gráfico ou use Gerar atividade. A folha A4 individual conserva o modelo original da v0.02_UEPB. Mantenha internet disponível para carregar as bibliotecas.
 
-## [Abrir o Atlas Vocálico](https://leonidasjr.github.io/vowel-atlas-uepb/)
+Os símbolos IPA identificam os alvos do protocolo. A realização pode divergir do alvo. O Atlas não força o posicionamento das vogais para coincidir com referências nativas.
 
-Nesta atividade, você vai construir o mapa acústico de doze vogais do inglês a partir da sua própria leitura. Cada ponto do gráfico representa uma vogal e combina as frequências dos dois primeiros formantes, F1 e F2, em hertz (Hz).
+## Método e revisão
+A segmentação confronta a energia da fala com pistas acústicas de see. A transcrição automática é secundária. O motor é o Praat WebAssembly. Nas janelas internas com nove quadros a cada 5 ms, a mediana estável é adotada se ambos os formantes convergirem a até 5% do ponto médio ou se ambos os desvios-padrão locais forem de até 1% da mediana. O cálculo é revisto com deslocamentos de ±5 ms.
 
-O Atlas abre em inglês. Para acompanhar as instruções em português, selecione **PT** e abra o **Guia rápido**. Mantenha a conexão com a internet durante a análise.
+Nesta revisão, com largura de banda B2 entre 500 e 800 Hz e janela completa, são avaliados localmente tetos de 5250 a 6500 Hz em passos de 250 Hz, com cinco formantes. Retêm-se candidatas estáveis de B2 inferior a 500 Hz e com separação de F3 e F2 maior que B2. Um grupo de pelo menos três ajustes deve representar maioria das candidatas elegíveis. Seus centros ficam a até 20 ms entre si e os pares de frequências concordam a até 5% do maior valor de cada formante. Seleciona-se o par observado de menor soma de distâncias logarítmicas ao grupo. Sem consenso, a estimativa inicial é mantida e sinalizada. Para B2 acima de 800 Hz permanece a rotina adicional de tetos e ordens LPC alternativas. Não há valores manuais de referência no critério de seleção.
 
-## Da gravação à entrega
+Em Revisar intervalos · TSV, consulte start_s, end_s e time_s em segundos. ceiling_consensus indica a seleção por consenso. support é o número de tetos concordantes. Os campos old_at_old, new_at_old, old_at_new e new_at_new são leituras pontuais para separar o efeito de configuração e tempo. As medidas finais estáveis são medianas e podem diferir das leituras pontuais. O intervalo original nunca é redefinido por esse teste de tetos.
 
-1. **Grave as doze frases.** Em um ambiente silencioso, leia cada frase uma vez, na ordem dos slides e no seu ritmo habitual. Faça uma pausa breve entre as frases. Se pular ou repetir alguma, refaça a gravação completa.
-2. **Selecione o áudio.** Preencha **Aluno(a)** e **Matrícula**. Em **Medir vogais da gravação**, escolha um único arquivo **WAV ou MP3** com toda a leitura. O roteiro já está no Atlas.
-3. **Baixe a planilha.** Quando a análise terminar, clique em **OK** e salve o TXT. Abra o arquivo em um editor de texto ou de planilhas. Se o programa pedir um separador, escolha **tabulação**.
-4. **Registre uma vogal por vez.** Em **Adicionar vogal**, copie os dados de uma mesma linha conforme a tabela abaixo e clique em **Ok**. Repita até o contador indicar **12 de 12 vogais**.
-5. **Revise e entregue.** Confira os pontos e a tabela. Clique em **Gerar atividade**, abra o PDF e verifique se ele contém seu nome, matrícula, gráfico e as doze medidas. Anexe o PDF à atividade no Google Classroom.
+Confira no Praat os avisos de ordem experimental (experimental_LPC), largura de banda alta (broad_B2), intervalo breve (short), sensibilidade a deslocamento (sensitive), discordância temporal (timing_disagreement) e pausa longa (gap). O programa não identifica o grau de proficiência. A revisão em duas gravações não constitui validação externa.
 
-## Como passar os dados do TXT para o Atlas
-
-| Coluna do TXT | O que fazer no Atlas |
-| --- | --- |
-| `PHRASE` | Use a frase para conferir a ordem da leitura. |
-| `WORD` | Digite apenas a palavra-alvo. Em “I see beat badly”, digite *beat*. |
-| `IPA` | Selecione o símbolo da vogal no teclado do Atlas ou digite-o sem colchetes. |
-| `F1_Hz` | Copie o valor para **F1 (Hz)**. |
-| `F2_Hz` | Copie o valor para **F2 (Hz)**. |
-
-**Use as medidas da sua gravação.** O símbolo IPA identifica o alvo do roteiro. Os valores de F1 e F2 descrevem a sua produção e podem diferir dos que aparecem em **Mostrar exemplo**. No gráfico, F1 aumenta de cima para baixo e F2 aumenta da direita para a esquerda.
-
-## Dúvidas frequentes
-
-- **Meu celular gravou em M4A.** Exporte ou converta o áudio para WAV ou MP3. Trocar apenas a extensão do arquivo não faz a conversão.
-- **Faltou uma medida.** Confira se o áudio contém as doze frases na ordem dos slides. Se a leitura estiver completa, guarde o áudio e o TXT e avise o professor. Deixe a medida em branco até receber orientação.
-- **Digitei um valor errado.** Use **Voltar uma vogal** para desfazer o último registro. Para corrigir uma linha anterior, exclua a medida na tabela e registre-a novamente.
-- **Baixei apenas uma imagem.** **Baixar gráfico** salva um JPEG. Para obter o PDF completo, selecione **Gerar atividade**.
-
-O áudio é processado no navegador. Se usar um computador compartilhado, salve seus arquivos em local pessoal e limpe os dados do site ao terminar.
-
-## Como citar
-
-**APA 7**  
-Silva Jr., L. (2026). *Vowel Atlas* (Version 0.01_UEPB) [Web application]. https://leonidasjr.github.io/vowel-atlas-uepb/
-
-**ABNT**  
-SILVA JR., Leônidas. **Atlas vocálico**. Versão 0.01_UEPB. [S. l.], 2026. Aplicativo web. Disponível em: https://leonidasjr.github.io/vowel-atlas-uepb/. Acesso em: 6 dez. 2026.
-
-© Leônidas Silva Jr., 2026. Conteúdo autoral sob [Creative Commons Atribuição 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/). Componentes de terceiros permanecem sujeitos às respectivas licenças.
+## GitHub Pages
+O arquivo index.html contém a aplicação. Guarde a versão anterior antes de atualizar. Não publique os arquivos individuais dos participantes.
