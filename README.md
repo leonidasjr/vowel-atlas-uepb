@@ -34,9 +34,11 @@ Esta edição foi preparada para a leitura das doze frases da disciplina. A segm
 
 O navegador pode guardar localmente a identificação e as medidas registradas. Em computador compartilhado, baixe seus resultados e limpe os dados do site ao terminar. Não publique gravações, planilhas ou atividades identificadas no repositório.
 
+===============================
+# *** Atualizações | Updates***
+===============================
 
-
-### Vowel Atlas • v0.02_UEPB
+## Vowel Atlas • v0.02_UEPB
 Revisão acústica de dezembro de 2026. Fonética da Língua Inglesa II • UEPB • Leônidas Silva Jr.
 
 ## Atividade
